@@ -4,7 +4,8 @@ sdk: docker
 app_port: 7860
 ---
 
-# Semantic Job Search API
+# Semantic Job Search API 
+**Live demo:** https://semantic-job-search-4ww7.onrender.com/docs (free tier, the first request may take about a minute to wake up)
 
 Embedding-based job search built with FastAPI. Jobs are embedded with
 all-MiniLM-L6-v2 (sentence-transformers) and ranked by cosine similarity.
