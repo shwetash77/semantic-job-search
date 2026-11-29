@@ -1,0 +1,569 @@
+[
+ {
+  "id": "j1",
+  "title": "Backend Engineer, Payments",
+  "description": "Build and scale payment APIs, handle transactions and webhooks, reliability and monitoring.",
+  "skills": [
+   "python",
+   "postgresql",
+   "fastapi",
+   "docker"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j2",
+  "title": "LLM Engineer",
+  "description": "Build LLM agents with tool use, prompting and structured outputs; evaluate output quality.",
+  "skills": [
+   "python",
+   "llm",
+   "agents",
+   "evals"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j3",
+  "title": "Machine Learning Engineer, Search",
+  "description": "Own semantic search and ranking over a large catalog using embeddings and vector databases.",
+  "skills": [
+   "python",
+   "embeddings",
+   "ranking",
+   "search"
+  ],
+  "remote": false
+ },
+ {
+  "id": "j4",
+  "title": "Frontend Developer",
+  "description": "Build responsive React interfaces and design system components.",
+  "skills": [
+   "react",
+   "typescript",
+   "css"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j5",
+  "title": "Data Engineer",
+  "description": "Build ETL pipelines, data validation and warehousing on cloud.",
+  "skills": [
+   "sql",
+   "airflow",
+   "python",
+   "spark"
+  ],
+  "remote": false
+ },
+ {
+  "id": "j6",
+  "title": "Java Backend Developer",
+  "description": "Develop Spring Boot microservices with REST APIs, JWT security and MySQL.",
+  "skills": [
+   "java",
+   "spring boot",
+   "microservices",
+   "mysql"
+  ],
+  "remote": false
+ },
+ {
+  "id": "j7",
+  "title": "DevOps Engineer",
+  "description": "Manage CI/CD, Kubernetes clusters, Terraform and cloud deployments.",
+  "skills": [
+   "kubernetes",
+   "terraform",
+   "aws",
+   "docker"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j8",
+  "title": "RAG Engineer",
+  "description": "Build retrieval augmented generation pipelines, chunking, embeddings and LLM evaluation.",
+  "skills": [
+   "python",
+   "rag",
+   "embeddings",
+   "llm"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j9",
+  "title": "Mobile Developer",
+  "description": "Build Android apps in Kotlin with offline sync and push notifications.",
+  "skills": [
+   "kotlin",
+   "android"
+  ],
+  "remote": false
+ },
+ {
+  "id": "j10",
+  "title": "Recommendation Systems Engineer",
+  "description": "Match users to items with retrieval and ranking models, personalisation and A/B tests.",
+  "skills": [
+   "python",
+   "recommendation",
+   "ranking",
+   "sql"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j11",
+  "title": "QA Automation Engineer",
+  "description": "Write automated API and UI tests, maintain CI test suites.",
+  "skills": [
+   "pytest",
+   "selenium",
+   "ci"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j12",
+  "title": "Data Analyst",
+  "description": "Create dashboards and SQL reports for business stakeholders.",
+  "skills": [
+   "sql",
+   "tableau",
+   "excel"
+  ],
+  "remote": false
+ },
+ {
+  "id": "j13",
+  "title": "Platform Engineer",
+  "description": "Build the internal developer platform: shared service infrastructure, APIs and tooling used by other teams; focus on reliability.",
+  "skills": [
+   "python",
+   "go",
+   "kubernetes",
+   "apis"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j14",
+  "title": "Backend Engineer, Marketplace",
+  "description": "Design REST services and database schemas for a two-sided marketplace; handle orders, concurrency and transactions.",
+  "skills": [
+   "java",
+   "spring boot",
+   "postgresql"
+  ],
+  "remote": false
+ },
+ {
+  "id": "j15",
+  "title": "Software Engineer, AI Agents",
+  "description": "Build autonomous agents that call external tools, keep memory across sessions and recover from errors.",
+  "skills": [
+   "python",
+   "llm",
+   "agents",
+   "tool use"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j16",
+  "title": "Prompt Engineer",
+  "description": "Design and test prompts, structured JSON outputs and guardrails for production LLM features.",
+  "skills": [
+   "llm",
+   "prompting",
+   "evals"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j17",
+  "title": "NLP Engineer",
+  "description": "Fine-tune language models for classification and entity extraction; manage training data quality.",
+  "skills": [
+   "python",
+   "nlp",
+   "pytorch"
+  ],
+  "remote": false
+ },
+ {
+  "id": "j18",
+  "title": "Data Curation Specialist",
+  "description": "Clean and validate text datasets for model training; find duplicates, schema errors and broken records.",
+  "skills": [
+   "python",
+   "sql",
+   "data quality"
+  ],
+  "remote": false
+ },
+ {
+  "id": "j19",
+  "title": "MLOps Engineer",
+  "description": "Deploy and monitor machine learning models in production; build pipelines for retraining and versioning.",
+  "skills": [
+   "python",
+   "docker",
+   "mlflow",
+   "aws"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j20",
+  "title": "Applied Scientist, Ranking",
+  "description": "Develop learning-to-rank models and offline metrics such as NDCG to improve the order of search results.",
+  "skills": [
+   "python",
+   "ranking",
+   "evaluation"
+  ],
+  "remote": false
+ },
+ {
+  "id": "j21",
+  "title": "Search Engineer",
+  "description": "Maintain Elasticsearch clusters, tune relevance and build indexing pipelines for text search.",
+  "skills": [
+   "elasticsearch",
+   "java",
+   "search"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j22",
+  "title": "Vector Database Engineer",
+  "description": "Operate vector stores and approximate nearest neighbour indexes; build embedding pipelines at scale.",
+  "skills": [
+   "embeddings",
+   "pgvector",
+   "python"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j23",
+  "title": "Full Stack Engineer",
+  "description": "Build features across a React frontend and Node.js APIs backed by PostgreSQL.",
+  "skills": [
+   "react",
+   "node",
+   "postgresql"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j24",
+  "title": "Angular Developer",
+  "description": "Develop enterprise web apps in Angular with TypeScript, RxJS and REST integration.",
+  "skills": [
+   "angular",
+   "typescript"
+  ],
+  "remote": false
+ },
+ {
+  "id": "j25",
+  "title": "Site Reliability Engineer",
+  "description": "Keep services available, define SLOs, respond to incidents and automate on-call work.",
+  "skills": [
+   "linux",
+   "python",
+   "monitoring"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j26",
+  "title": "Cloud Engineer",
+  "description": "Design AWS infrastructure, networking and IAM; control cloud spend.",
+  "skills": [
+   "aws",
+   "terraform"
+  ],
+  "remote": false
+ },
+ {
+  "id": "j27",
+  "title": "Security Engineer",
+  "description": "Review code for vulnerabilities; manage authentication, secrets and penetration tests.",
+  "skills": [
+   "security",
+   "python"
+  ],
+  "remote": false
+ },
+ {
+  "id": "j28",
+  "title": "Database Administrator",
+  "description": "Tune slow PostgreSQL queries, design schemas, manage replication, backups and migrations.",
+  "skills": [
+   "postgresql",
+   "sql"
+  ],
+  "remote": false
+ },
+ {
+  "id": "j29",
+  "title": "Data Scientist",
+  "description": "Build predictive models of customer behaviour, run experiments and explain results with statistics.",
+  "skills": [
+   "python",
+   "statistics",
+   "sql"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j30",
+  "title": "Analytics Engineer",
+  "description": "Turn raw data into trusted metrics: model tables in a warehouse with dbt and keep dashboards accurate.",
+  "skills": [
+   "sql",
+   "dbt",
+   "bigquery"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j31",
+  "title": "Business Intelligence Developer",
+  "description": "Build Power BI reports and data marts for finance and operations teams.",
+  "skills": [
+   "powerbi",
+   "sql"
+  ],
+  "remote": false
+ },
+ {
+  "id": "j32",
+  "title": "iOS Developer",
+  "description": "Build iPhone apps in Swift with SwiftUI and offline storage.",
+  "skills": [
+   "swift",
+   "ios"
+  ],
+  "remote": false
+ },
+ {
+  "id": "j33",
+  "title": "Flutter Developer",
+  "description": "Ship apps for both Android and iOS from one codebase using Flutter and Dart, with REST backends.",
+  "skills": [
+   "flutter",
+   "dart"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j34",
+  "title": "Game Developer",
+  "description": "Create gameplay systems, physics and interactive 3D scenes in Unity with C#.",
+  "skills": [
+   "unity",
+   "c#"
+  ],
+  "remote": false
+ },
+ {
+  "id": "j35",
+  "title": "Embedded Systems Engineer",
+  "description": "Write firmware in C for microcontrollers and sensors.",
+  "skills": [
+   "c",
+   "embedded"
+  ],
+  "remote": false
+ },
+ {
+  "id": "j36",
+  "title": "Blockchain Developer",
+  "description": "Write and audit smart contracts in Solidity that run on Ethereum.",
+  "skills": [
+   "solidity",
+   "ethereum"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j37",
+  "title": "Technical Support Engineer",
+  "description": "Troubleshoot customer API integrations, read logs and write clear replies.",
+  "skills": [
+   "apis",
+   "sql",
+   "support"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j38",
+  "title": "Solutions Architect",
+  "description": "Design customer integrations and system architecture; run technical workshops.",
+  "skills": [
+   "architecture",
+   "cloud",
+   "apis"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j39",
+  "title": "Product Manager, AI",
+  "description": "Define the roadmap for AI features, write specs and measure model quality with users.",
+  "skills": [
+   "product",
+   "ai"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j40",
+  "title": "UX Designer",
+  "description": "Design user flows and prototypes in Figma; run usability tests.",
+  "skills": [
+   "figma",
+   "research"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j41",
+  "title": "Technical Writer",
+  "description": "Write clear API documentation and developer guides.",
+  "skills": [
+   "documentation",
+   "apis"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j42",
+  "title": "Engineering Manager",
+  "description": "Lead a team of backend engineers: plan sprints, hire and mentor.",
+  "skills": [
+   "leadership",
+   "agile"
+  ],
+  "remote": false
+ },
+ {
+  "id": "j43",
+  "title": "Python Backend Developer",
+  "description": "Build FastAPI and Django services, background jobs and integrations with third-party APIs.",
+  "skills": [
+   "python",
+   "fastapi",
+   "django",
+   "postgresql"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j44",
+  "title": "Node.js Backend Developer",
+  "description": "Build REST and GraphQL services in Node.js with Redis caching.",
+  "skills": [
+   "node",
+   "graphql",
+   "redis"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j45",
+  "title": "Golang Developer",
+  "description": "Write high-throughput microservices in Go using gRPC for typed remote calls.",
+  "skills": [
+   "go",
+   "grpc",
+   "microservices"
+  ],
+  "remote": false
+ },
+ {
+  "id": "j46",
+  "title": "Computer Vision Engineer",
+  "description": "Train image models for object detection and segmentation.",
+  "skills": [
+   "python",
+   "pytorch",
+   "opencv"
+  ],
+  "remote": false
+ },
+ {
+  "id": "j47",
+  "title": "Speech Recognition Engineer",
+  "description": "Improve speech-to-text accuracy and build audio data pipelines.",
+  "skills": [
+   "python",
+   "asr"
+  ],
+  "remote": false
+ },
+ {
+  "id": "j48",
+  "title": "Chatbot Developer",
+  "description": "Build conversational assistants that answer customer questions using LLMs and retrieval over help articles.",
+  "skills": [
+   "python",
+   "llm",
+   "rag",
+   "chatbot"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j49",
+  "title": "Data Annotation Lead",
+  "description": "Manage annotation teams, write labeling guidelines and audit label quality for model training data.",
+  "skills": [
+   "data quality",
+   "annotation"
+  ],
+  "remote": false
+ },
+ {
+  "id": "j50",
+  "title": "LLM Evaluation Engineer",
+  "description": "Build benchmarks and automated graders to measure model answers and catch regressions over time.",
+  "skills": [
+   "python",
+   "evals",
+   "llm"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j51",
+  "title": "Technical Recruiter",
+  "description": "Source engineers, run screening calls and manage the hiring pipeline.",
+  "skills": [
+   "recruiting"
+  ],
+  "remote": true
+ },
+ {
+  "id": "j52",
+  "title": "Career Product Engineer",
+  "description": "Build features that help students and early-career people with resume feedback and job matching using LLMs.",
+  "skills": [
+   "python",
+   "llm",
+   "matching",
+   "apis"
+  ],
+  "remote": true
+ }
+]
