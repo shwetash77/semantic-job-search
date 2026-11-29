@@ -3,6 +3,23 @@ title: Semantic Job Search
 sdk: docker
 app_port: 7860
 ---
+
+# Semantic Job Search API
+
+Embedding-based job search built with FastAPI. Jobs are embedded with
+all-MiniLM-L6-v2 (sentence-transformers) and ranked by cosine similarity.
+Supports incremental indexing (`POST /jobs`), remote-only filtering,
+an optional skill-keyword hybrid boost, and a relevance threshold (`min_score`).
+
+## Run
+    pip install -r requirements.txt
+    uvicorn app:app --reload
+Then open http://localhost:8000/docs
+
+## Evaluate
+    python eval.py            # Recall@3, Precision, MRR
+    python eval.py --sweep    # compare min_score thresholds
+
 ## Results (52 jobs, 24 hand-labelled queries, k=3)
 
 | Method | Recall@3 | Precision | MRR |
