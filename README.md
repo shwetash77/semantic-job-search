@@ -5,7 +5,8 @@ app_port: 7860
 ---
 
 # Semantic Job Search API 
-**Live demo:** https://semantic-job-search-4ww7.onrender.com/docs (free tier, the first request may take about a minute to wake up)
+**Live demo:** **Live app:** https://semantic-job-search-theta.vercel.app/
+**Live demo:** https://semantic-job-search-theta.vercel.app/ | **Figma design:** _add Figma link_
 
 Embedding-based job search built with FastAPI. Jobs are embedded with
 all-MiniLM-L6-v2 (sentence-transformers) and ranked by cosine similarity.
