@@ -2,7 +2,7 @@
 
 React (Vite) frontend for the Semantic Job Search API. Describe the work you want in plain words and get jobs ranked by meaning.
 
-**Live demo:** _add Vercel link_ | **Figma design:** _add Figma link_
+**Live demo:** **Live demo:** https://YOUR-PROJECT.vercel.app | **Figma design:** _add Figma link_
 
 ## Run
     npm install
